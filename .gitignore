@@ -1,0 +1,13 @@
+__pycache__/
+bin/
+obj/
+# built packages: see Releases
+dist/
+# hold the full game database or a player name: never commit
+*.bascr
+db.zip
+# render drafts
+preview/index.html
+preview/*_v[0-9].jpg
+preview/*_full.jpg
+preview/*_side.jpg

@@ -1,0 +1,167 @@
+﻿Id,Turkish unit,3D model and picture borrowed from
+140000,PARS III 8x8,Stryker ICV
+140001,PARS IV 8x8,Stryker ICV
+140002,Kirpi I 4x4,M-ATV
+140003,Kirpi I 6x6,M-ATV
+140004,Kirpi II,M-ATV
+140005,Vuran MRAP,M-ATV
+140006,T-70 Black Hawk,UH-60M Blackhawk
+140007,S-70A-28D,UH-60M Blackhawk
+140008,UH-1H,UH-1Y Venom
+140009,AS532 Cougar AL,UH-1Y Venom
+140010,AS532 Cougar UL,UH-60M Blackhawk
+140011,ACV-15 IFV,M2A2 Bradley
+140012,ACV-15 APC,M113A3
+140013,Tulpar IFV,M2A3 Bradley
+140014,Otokar Cobra II,M1117 Guardian
+140015,Otokar Cobra I,Humvee RWS
+140016,Ejder 4x4 TTZA,M1117 Guardian
+140017,Ejder 4x4 Recce,M1117 Guardian
+140018,Otokar Engerek,RSOV
+140019,BTR-60PB,BTR-80
+140020,BTR-80,BTR-80
+140021,M113A2T2,M113A3
+140022,ZAHA,AAVP-7A1
+140023,AB-412,UH-1Y Venom
+140024,Arma 6x6,TPz Fuchs
+140025,Mi-17-1V,Mi-8MTV-5 Zeleniy
+140026,Komando Keşif,Cavalry Scouts
+140027,MAK Timi,Pararescue
+140028,Bayraktar AKINCI,MQ-9 Reaper
+140029,PARS 6x6 Recon,Stryker RV
+140030,Komando Kornet,CAAT TOW-2A
+140031,Komando ATGM,CAAT TOW-2A
+140032,Komando Mk19,Mk19 AGL team
+140033,Komando M2,M2 HMG team
+140034,1. Komando Tugayı,Airborne
+140035,2. Komando Tugayı,Airborne
+140036,2. Komando Tugayı,Airborne
+140037,Leopard 1A5T Volkan,M60A1
+140038,Leopard 1A3T,M60A1
+140039,Kaplan STA,M901A3
+140040,ACV-15 TOW,M901A3
+140041,ACV-30 Engineer,M113A3
+140042,HAWK XXI,Patriot PAC-2
+140043,T-122 Sakarya,9K51 Grad
+140044,TRG-300 Kasırga,9K58 Smerch
+140045,BMC 235-16,LMTV
+140046,M110A2,2S7M Malka
+140047,HİSAR-A,SLAMRAAM
+140048,AH-1F Cobra,AH-1W Supercobra
+140049,AH-1S Cobra,AH-1W Supercobra
+140050,C-130E,C-130J-30 Hercules
+140051,F-16C Block 40,F-16C Fighting Falcon
+140052,F-16C Block 50,F-16C Fighting Falcon
+140053,F-16C Block 50+,F-16C Fighting Falcon
+140054,F-16 ÖZGÜR,F-16V Viper
+140055,Süvari İzciler,Scouts Stryker
+140056,Süvari İzciler,Scouts Stryker
+140057,Keskin Nişancı,Army Snipers
+140058,Tulpar Recon,Stryker RV
+140059,ACV-15 Recce,M2A2 Bradley
+140060,ANKA-S,MQ-1C Gray Eagle
+140061,RPG Timi,Mech. Engineers
+140062,RPG Timi,Mech. Engineers
+140063,Mekanize Piyade,Mech. Riflemen
+140064,Piyade,Troopers AT
+140065,FIM-92C Stinger,Stinger team
+140066,Ağır Silah Timi,Weapons Squad
+140067,M60TM,M60A1
+140068,M60 MZK,M60A1
+140069,M60A3 TTS,M60A1
+140070,M60T Sabra,M60A1
+140071,Leopard 2A4 TR,Leopard 2A6
+140072,Tulpar MT,M10 Booker M35
+140073,M125A1,M1064A3
+140074,ACV-15 MC,M1287 MCV
+140075,Tulpar Korkut,Derivatsiya
+140076,GÜRZ,Stryker M-SHORAD
+140077,T-155 Fırtına,PzH 2000
+140078,T-155 Yavuz,M109A6 Paladin
+140079,M270A1 ATACMS,M270A1 MLRS
+140080,Seyit 8x8,HEMTT
+140081,BMC 380-26,MTV
+140082,ÖKK Keskin Nişancı,Scout Snipers
+140083,JTAC Timi,Airborne Recce
+140084,Bayraktar TB2 ISR,RQ-7 Shadow
+140085,Bayraktar TB2S,MQ-1 Predator
+140086,ANKA-3,F-35A
+140087,Roketsan Pusu,Humvee TOW-2
+140088,FIST,Rangers
+140089,ÖKK Komando,Green Berets
+140090,ÖKK Manga,Delta Force
+140091,ÖKK Manga,Delta Force
+140092,İstihkâm CG,Combat Engineers
+140093,AGL Timi,Mk19 AGL team
+140094,Bordo Bereliler AA,Rangers Stinger
+140095,SİPER,Patriot PAC-3
+140096,Korkut,M163 PIVADS
+140097,BORA,9K720 Iskander
+140098,M113 M45 Quad,M163 PIVADS
+140099,M939 5T,LMTV
+140100,Rapier 2000,SLAMRAAM
+140101,T129B ATAK,AH-1Z Viper
+140102,S-70 Yarasa,MH-60M SOAR
+140103,CN-235 CASA,C-130J-30 Hercules
+140104,C-160 Transall,C-130J-30 Hercules
+140105,F-4E 2020,F-15E Strike Eagle
+140106,MMU KAAN,KF-21 Boramae
+140107,Hürjet,F-16C Fighting Falcon
+140108,SAT Komando,Marine Raiders
+140109,SAT Komando,Marine Raiders
+140110,SAS Keskin Nişancı,Rangers Snipers
+140111,SAS İzci Timi,Force Recon
+140112,SAS İzci Timi,Force Recon
+140113,PARS Alpha 8x8 Recce,Stryker RV
+140114,Cobra I Recce,Humvee LRAS3
+140115,M113 Recce,M113A3
+140116,Kaplan Recon,M8 AGS
+140117,Amfibi Piyade,Marines
+140118,Amfibi Piyade,Marines
+140119,Amfibi OMTAS,Rangers Javelin
+140120,Amfibi Silah Timi,M2 HMG team
+140121,Amfibi Tank Avcıları,Rangers RAWS
+140122,Altay,K2 Black Panther
+140123,M48A5T2,M60A1
+140124,Cobra II ATGM,Humvee TOW-2
+140125,M113 TOW,M901A3
+140126,PARS 8x8 MGS,Stryker MGS
+140127,PARS 8x8 AFV,Stryker ICV
+140128,M106A2,M1064A3
+140129,PARS 8x8 120mm,Stryker MC
+140130,Unimog U1300,LMTV
+140131,BMC 215-09,LMTV
+140132,BMC 10 Ton,MTV
+140133,Vuran AA,AN/TWQ-1 Avenger
+140134,ACV-15 Atılgan,M6 Linebacker
+140135,AH-1W Super Cobra,AH-1W Supercobra
+140136,CH-47F Chinook,CH-47 Chinook
+140137,SH-70B Seahawk,UH-60M Blackhawk
+140138,Keşif Mangası,Scouts Stryker
+140139,Motorize Keşif,Airborne Recce
+140140,Motorize Keşif,Airborne Recce
+140141,Kirpi I Recce,M-ATV
+140142,Ejder TTZA Recce,Humvee LRAS3
+140143,ANKA-B,MQ-1 Predator
+140144,TAI AKSUNGUR,MQ-9 Reaper
+140145,İstihkâm,Combat Engineers
+140146,PÖH CQC,Rangers CQC
+140147,Motorize Mk19,Rangers Mk47 AGL
+140148,Yedek Piyade,Reserve Marines
+140149,Motorize Silah Timi,Rangers
+140150,Motorize Silah Timi,Rangers Javelin
+140151,Motorize Silah Timi,Mech. Riflemen AA
+140152,MILAN Timi,CAAT TOW-2A
+140153,PARS 4x4 STA,Humvee TOW-2
+140154,HEMTT,HEMTT
+140155,MAN 6x6,MTV
+140156,HİSAR-O+,SLAMRAAM
+140157,KMS Zıpkın,AN/TWQ-1 Avenger
+140158,TRLG-230,M142 HIMARS
+140159,Vuran MC,Stryker MC
+140160,AB-212,UH-1Y Venom
+140161,Bell 429 Emniyet,OH-58D Kiowa Warrior
+140162,T129A EDH,AH-1Z Viper
+140163,A400M Atlas,C-17 Globemaster
+140164,F-16C Block 30,F-16C Fighting Falcon
+140165,F-16V Block 70,F-16V Viper

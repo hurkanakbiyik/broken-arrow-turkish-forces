@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework><AssemblyName>TurkishForces</AssemblyName><RootNamespace>TurkishForces</RootNamespace>
+    <Nullable>disable</Nullable><LangVersion>latest</LangVersion><AllowUnsafeBlocks>true</AllowUnsafeBlocks><DebugType>none</DebugType><Version>0.1.1</Version>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework><AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <!-- MelonLoader folder (net6 dlls) and the generated Il2Cpp assemblies; override on the command line -->
+    <Melon Condition="'$(Melon)'==''">..\..\..\broken_arrow_modded\MelonLoader\net6</Melon>
+    <Interop Condition="'$(Interop)'==''">..\..\..\broken_arrow_modded\MelonLoader\Il2CppAssemblies</Interop>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(Melon)\MelonLoader.dll" Private="false" /><Reference Include="$(Melon)\0Harmony.dll" Private="false" />
+    <Reference Include="$(Melon)\Il2CppInterop.Runtime.dll" Private="false" /><Reference Include="$(Melon)\Il2CppInterop.Common.dll" Private="false" />
+    <Reference Include="$(Interop)\Il2CppBrokenArrow.dll" Private="false" /><Reference Include="$(Interop)\Il2CppNetworkCommon.dll" Private="false" />
+    <Reference Include="$(Interop)\Il2Cppmscorlib.dll" Private="false" /><Reference Include="$(Interop)\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(Interop)\UnityEngine.ImageConversionModule.dll" Private="false" /><Reference Include="$(Interop)\Il2CppSirenix.*.dll" Private="false" />
+  </ItemGroup>
+  <!-- -p:Edition=FreedomArrow builds the add-on for the Freedom Arrow mod -->
+  <PropertyGroup><PackDir>..\data\pack</PackDir></PropertyGroup>
+  <PropertyGroup Condition="'$(Edition)'=='FreedomArrow'"><AssemblyName>TurkishForcesFA</AssemblyName><Version>0.5.0</Version><DefineConstants>$(DefineConstants);FREEDOM_ARROW</DefineConstants><PackDir>..\data\pack_fa</PackDir></PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="$(PackDir)\*.json" LogicalName="pack/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\data\icons\*.png" LogicalName="icons/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\data\text.json" LogicalName="text.json" />
+    <EmbeddedResource Condition="'$(Edition)'=='FreedomArrow'" Include="..\data\models_fa.json" LogicalName="models.json" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,332 @@
+{
+ "PARS III 8x8": {
+  "file": "../TurkishForces/models/tr_pars8.fam",
+  "battle": "../TurkishForces/models/tr_pars8.fam",
+  "lods": [
+   "../TurkishForces/models/tr_pars8_l1.fam",
+   "../TurkishForces/models/tr_pars8_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d|^weapon_\\d|^(Dragoon|ICV|RV|30mm|30mmJAVELIN)$|_skinned_(Dragoon|ICV|RV|30mm|30mmJAVELIN)$"
+ },
+ "PARS IV 8x8": {
+  "file": "../TurkishForces/models/tr_pars8.fam",
+  "battle": "../TurkishForces/models/tr_pars8.fam",
+  "lods": [
+   "../TurkishForces/models/tr_pars8_l1.fam",
+   "../TurkishForces/models/tr_pars8_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d|^weapon_\\d|^(Dragoon|ICV|RV|30mm|30mmJAVELIN)$|_skinned_(Dragoon|ICV|RV|30mm|30mmJAVELIN)$"
+ },
+ "PARS 8x8 AFV": {
+  "file": "../TurkishForces/models/tr_pars8.fam",
+  "battle": "../TurkishForces/models/tr_pars8.fam",
+  "lods": [
+   "../TurkishForces/models/tr_pars8_l1.fam",
+   "../TurkishForces/models/tr_pars8_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d|^weapon_\\d|^(Dragoon|ICV|RV|30mm|30mmJAVELIN)$|_skinned_(Dragoon|ICV|RV|30mm|30mmJAVELIN)$"
+ },
+ "PARS Alpha 8x8 Recce": {
+  "file": "../TurkishForces/models/tr_pars8.fam",
+  "battle": "../TurkishForces/models/tr_pars8.fam",
+  "lods": [
+   "../TurkishForces/models/tr_pars8_l1.fam",
+   "../TurkishForces/models/tr_pars8_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d|^weapon_\\d|^(Dragoon|ICV|RV|30mm|30mmJAVELIN)$|_skinned_(Dragoon|ICV|RV|30mm|30mmJAVELIN)$"
+ },
+ "PARS 6x6 Recon": {
+  "file": "../TurkishForces/models/tr_pars6.fam",
+  "battle": "../TurkishForces/models/tr_pars6.fam",
+  "lods": [
+   "../TurkishForces/models/tr_pars6_l1.fam",
+   "../TurkishForces/models/tr_pars6_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d|^weapon_\\d|^(Dragoon|ICV|RV|30mm|30mmJAVELIN)$|_skinned_(Dragoon|ICV|RV|30mm|30mmJAVELIN)$"
+ },
+ "Kirpi I 4x4": {
+  "file": "../TurkishForces/models/tr_kirpi4.fam",
+  "battle": "../TurkishForces/models/tr_kirpi4.fam",
+  "lods": [
+   "../TurkishForces/models/tr_kirpi4_l1.fam",
+   "../TurkishForces/models/tr_kirpi4_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d|^weapon_\\d|^turret$|_skinned_turret$"
+ },
+ "Kirpi I Recce": {
+  "file": "../TurkishForces/models/tr_kirpi4.fam",
+  "battle": "../TurkishForces/models/tr_kirpi4.fam",
+  "lods": [
+   "../TurkishForces/models/tr_kirpi4_l1.fam",
+   "../TurkishForces/models/tr_kirpi4_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d|^weapon_\\d|^turret$|_skinned_turret$"
+ },
+ "Kirpi I 6x6": {
+  "file": "../TurkishForces/models/tr_kirpi6.fam",
+  "battle": "../TurkishForces/models/tr_kirpi6.fam",
+  "lods": [
+   "../TurkishForces/models/tr_kirpi6_l1.fam",
+   "../TurkishForces/models/tr_kirpi6_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d|^weapon_\\d|^turret$|_skinned_turret$"
+ },
+ "Kirpi II": {
+  "file": "../TurkishForces/models/tr_kirpi2.fam",
+  "battle": "../TurkishForces/models/tr_kirpi2.fam",
+  "lods": [
+   "../TurkishForces/models/tr_kirpi2_l1.fam",
+   "../TurkishForces/models/tr_kirpi2_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d|^weapon_\\d|^turret$|_skinned_turret$"
+ },
+ "Vuran MRAP": {
+  "file": "../TurkishForces/models/tr_vuran.fam",
+  "battle": "../TurkishForces/models/tr_vuran.fam",
+  "lods": [
+   "../TurkishForces/models/tr_vuran_l1.fam",
+   "../TurkishForces/models/tr_vuran_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d|^weapon_\\d|^turret$|_skinned_turret$"
+ },
+ "Otokar Cobra II": {
+  "file": "../TurkishForces/models/tr_cobra2.fam",
+  "battle": "../TurkishForces/models/tr_cobra2.fam",
+  "lods": [
+   "../TurkishForces/models/tr_cobra2_l1.fam",
+   "../TurkishForces/models/tr_cobra2_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d|^weapon_\\d|^Turret (M1117|M1200|AAVP)$|_skinned_Turret "
+ },
+ "Ejder 4x4 TTZA": {
+  "file": "../TurkishForces/models/tr_ejder.fam",
+  "battle": "../TurkishForces/models/tr_ejder.fam",
+  "lods": [
+   "../TurkishForces/models/tr_ejder_l1.fam",
+   "../TurkishForces/models/tr_ejder_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d|^weapon_\\d|^Turret (M1117|M1200|AAVP)$|_skinned_Turret "
+ },
+ "Ejder 4x4 Recce": {
+  "file": "../TurkishForces/models/tr_ejder.fam",
+  "battle": "../TurkishForces/models/tr_ejder.fam",
+  "lods": [
+   "../TurkishForces/models/tr_ejder_l1.fam",
+   "../TurkishForces/models/tr_ejder_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d|^weapon_\\d|^Turret (M1117|M1200|AAVP)$|_skinned_Turret "
+ },
+ "ZAHA": {
+  "file": "../TurkishForces/models/tr_zaha.fam",
+  "battle": "../TurkishForces/models/tr_zaha.fam",
+  "lods": [
+   "../TurkishForces/models/tr_zaha_l1.fam",
+   "../TurkishForces/models/tr_zaha_l2.fam"
+  ],
+  "align": false,
+  "keep": ""
+ },
+ "Kaplan STA": {
+  "file": "../TurkishForces/models/tr_kaplan_sta.fam",
+  "battle": "../TurkishForces/models/tr_kaplan_sta.fam",
+  "lods": [
+   "../TurkishForces/models/tr_kaplan_sta_l1.fam",
+   "../TurkishForces/models/tr_kaplan_sta_l2.fam"
+  ],
+  "align": false,
+  "keep": ""
+ },
+ "Korkut": {
+  "file": "../TurkishForces/models/tr_korkut.fam",
+  "battle": "../TurkishForces/models/tr_korkut.fam",
+  "lods": [
+   "../TurkishForces/models/tr_korkut_l1.fam",
+   "../TurkishForces/models/tr_korkut_l2.fam"
+  ],
+  "align": false,
+  "keep": ""
+ },
+ "HISAR-A": {
+  "file": "../TurkishForces/models/tr_hisar_a.fam",
+  "battle": "../TurkishForces/models/tr_hisar_a.fam",
+  "lods": [
+   "../TurkishForces/models/tr_hisar_a_l1.fam",
+   "../TurkishForces/models/tr_hisar_a_l2.fam"
+  ],
+  "align": false,
+  "keep": ""
+ },
+ "HISAR-O+": {
+  "file": "../TurkishForces/models/tr_hisar_o.fam",
+  "battle": "../TurkishForces/models/tr_hisar_o.fam",
+  "lods": [
+   "../TurkishForces/models/tr_hisar_o_l1.fam",
+   "../TurkishForces/models/tr_hisar_o_l2.fam"
+  ],
+  "align": false,
+  "keep": ""
+ },
+ "SIPER": {
+  "file": "../TurkishForces/models/tr_siper.fam",
+  "battle": "../TurkishForces/models/tr_siper.fam",
+  "lods": [
+   "../TurkishForces/models/tr_siper_l1.fam",
+   "../TurkishForces/models/tr_siper_l2.fam"
+  ],
+  "align": false,
+  "keep": ""
+ },
+ "BORA": {
+  "file": "../TurkishForces/models/tr_bora.fam",
+  "battle": "../TurkishForces/models/tr_bora.fam",
+  "lods": [
+   "../TurkishForces/models/tr_bora_l1.fam",
+   "../TurkishForces/models/tr_bora_l2.fam"
+  ],
+  "align": false,
+  "keep": ""
+ },
+ "TRG-300 Kasirga": {
+  "file": "../TurkishForces/models/tr_kasirga.fam",
+  "battle": "../TurkishForces/models/tr_kasirga.fam",
+  "lods": [
+   "../TurkishForces/models/tr_kasirga_l1.fam",
+   "../TurkishForces/models/tr_kasirga_l2.fam"
+  ],
+  "align": false,
+  "keep": ""
+ },
+ "Roketsan Pusu": {
+  "file": "../TurkishForces/models/tr_pusu.fam",
+  "battle": "../TurkishForces/models/tr_pusu.fam",
+  "lods": [
+   "../TurkishForces/models/tr_pusu_l1.fam",
+   "../TurkishForces/models/tr_pusu_l2.fam"
+  ],
+  "align": false,
+  "keep": ""
+ },
+ "Bayraktar TB2 ISR": {
+  "file": "../TurkishForces/models/tr_tb2.fam",
+  "battle": "../TurkishForces/models/tr_tb2_b.fam",
+  "lods": [
+   "../TurkishForces/models/tr_tb2_l1.fam",
+   "../TurkishForces/models/tr_tb2_l2.fam"
+  ],
+  "align": false,
+  "keep": ""
+ },
+ "Bayraktar TB2S": {
+  "file": "../TurkishForces/models/tr_tb2.fam",
+  "battle": "../TurkishForces/models/tr_tb2_b.fam",
+  "lods": [
+   "../TurkishForces/models/tr_tb2_l1.fam",
+   "../TurkishForces/models/tr_tb2_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d"
+ },
+ "Bayraktar AKINCI": {
+  "file": "../TurkishForces/models/tr_akinci.fam",
+  "battle": "../TurkishForces/models/tr_akinci_b.fam",
+  "lods": [
+   "../TurkishForces/models/tr_akinci_l1.fam",
+   "../TurkishForces/models/tr_akinci_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d"
+ },
+ "TAI AKSUNGUR": {
+  "file": "../TurkishForces/models/tr_aksungur.fam",
+  "battle": "../TurkishForces/models/tr_aksungur_b.fam",
+  "lods": [
+   "../TurkishForces/models/tr_aksungur_l1.fam",
+   "../TurkishForces/models/tr_aksungur_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d"
+ },
+ "ANKA-S": {
+  "file": "../TurkishForces/models/tr_anka.fam",
+  "battle": "../TurkishForces/models/tr_anka_b.fam",
+  "lods": [
+   "../TurkishForces/models/tr_anka_l1.fam",
+   "../TurkishForces/models/tr_anka_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d"
+ },
+ "ANKA-B": {
+  "file": "../TurkishForces/models/tr_anka.fam",
+  "battle": "../TurkishForces/models/tr_anka_b.fam",
+  "lods": [
+   "../TurkishForces/models/tr_anka_l1.fam",
+   "../TurkishForces/models/tr_anka_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d"
+ },
+ "ANKA-3": {
+  "file": "../TurkishForces/models/tr_anka3.fam",
+  "battle": "../TurkishForces/models/tr_anka3_b.fam",
+  "lods": [
+   "../TurkishForces/models/tr_anka3_l1.fam",
+   "../TurkishForces/models/tr_anka3_l2.fam"
+  ],
+  "align": false,
+  "keep": ""
+ },
+ "MMU KAAN": {
+  "file": "../TurkishForces/models/tr_kaan.fam",
+  "battle": "../TurkishForces/models/tr_kaan_b.fam",
+  "lods": [
+   "../TurkishForces/models/tr_kaan_l1.fam",
+   "../TurkishForces/models/tr_kaan_l2.fam"
+  ],
+  "align": false,
+  "keep": ""
+ },
+ "Hurjet": {
+  "file": "../TurkishForces/models/tr_hurjet.fam",
+  "battle": "../TurkishForces/models/tr_hurjet_b.fam",
+  "lods": [
+   "../TurkishForces/models/tr_hurjet_l1.fam",
+   "../TurkishForces/models/tr_hurjet_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d"
+ },
+ "T129B ATAK": {
+  "file": "../TurkishForces/models/tr_atak.fam",
+  "battle": "../TurkishForces/models/tr_atak.fam",
+  "lods": [
+   "../TurkishForces/models/tr_atak_l1.fam",
+   "../TurkishForces/models/tr_atak_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d"
+ },
+ "T129A EDH": {
+  "file": "../TurkishForces/models/tr_atak.fam",
+  "battle": "../TurkishForces/models/tr_atak.fam",
+  "lods": [
+   "../TurkishForces/models/tr_atak_l1.fam",
+   "../TurkishForces/models/tr_atak_l2.fam"
+  ],
+  "align": false,
+  "keep": "^turret_\\d"
+ }
+}
