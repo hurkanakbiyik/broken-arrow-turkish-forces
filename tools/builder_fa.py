@@ -55,7 +55,6 @@ REAL = {   # unit: (model, donor parts that stay visible, length, width, height,
     "t129b": ("atak", PYLON, 13.5, 3.0, 3.4, 5000, "TUSAŞ T129B ATAK with UMTAS and Cirit missiles and a 20 mm gun that follows the crew's helmets."),
     "t129a": ("atak", PYLON, 13.5, 3.0, 3.4, 4800, "T129A EDH, the early ATAK version with gun and unguided rockets."),
 }
-FLYING = ("tb2", "akinci", "aksungur", "anka", "anka3", "kaan", "hurjet")      # landing gear only in the armory
 
 def own_models(b):
     """card pictures, sizes and texts of the units with their own model; returns the entries for the model loader"""
@@ -65,8 +64,7 @@ def own_models(b):
         mods = {x["Id"] for x in b.out["Modifications"] if x["UnitId"] == u["Id"]}
         for o in b.out["Options"]:
             if o["ModificationId"] in mods: o.update(ThumbnailOverride=None, PortraitOverride=None)
-        fly = "_b" if m in FLYING else ""
-        out[u["Name"]] = dict(file=f"{P}{m}.fam", battle=f"{P}{m}{fly}.fam", lods=[f"{P}{m}_l1.fam", f"{P}{m}_l2.fam"], align=False, keep=keep)
+        out[u["Name"]] = dict(file=f"{P}{m}.fam", battle=f"{P}{m}_b.fam", lods=[f"{P}{m}_l1.fam", f"{P}{m}_l2.fam"], align=False, keep=keep)
     labels(b); return out
 
 LABEL_OPT = {("btr60", "RU_BTR82-Label"): "btrags", ("btr80", "Custom_Option_2A72"): "btr82", ("btr80", "Custom_Option_AG17_AGL"): "btrags", ("tulpar_mt", "US_BOOKER_50MM-Label"): "tulpar_mt50", ("korkut_t", "RU_DERIVACIYA_SOSNA-Label"): "korkut_ts"}

@@ -10,7 +10,7 @@ Pull requests are welcome. For a larger change, open an issue first so that nobo
 | `tools/builder.py`, `builder_fa.py`, `build.py` | turn the roster into data tables and check them |
 | `data/pack_fa`, `data/pack` | the finished tables (with and without Freedom Arrow) |
 | `src/` | the mod itself (C#, MelonLoader) |
-| `blender/` | the 3D models as Python scripts for Blender 5.3 (`models.py`), textures and card pictures |
+| `blender/` | the 3D models as Python scripts for Blender 5.3: `models.py` (the vehicles), `kit.py` (bolts, hatches, wheels, tracks, wings), `shade.py` (paint and wear), `run.py` (bakes and exports), `fat.py` (compresses the textures) |
 | `labels/` | unit labels (`make.py`) and specialization badges (`specs.py`), drawn with Pillow |
 | `tests/` | merge test |
 
@@ -20,7 +20,10 @@ Labels, badges, texts and models can be changed with Python and Blender alone:
 
     python labels/specs.py <output folder> preview.png
     python labels/make.py <output folder> preview.png all
-    cd blender && ./all.sh <scratch folder> pars8
+    cd blender
+    blender -b --factory-startup -P run.py -- pars8 <output folder> look      # quick pictures in daylight, about 20 seconds
+    pip install --target <packages> etcpak numpy scipy Pillow
+    ./all.sh <work folder> <packages> pars8                                    # full quality; the game files end up in <work folder>/game
 
 ## With the game data
 

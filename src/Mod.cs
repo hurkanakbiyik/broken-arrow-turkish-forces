@@ -19,7 +19,7 @@ using MelonLoader;
 using UnityEngine;
 
 #if FREEDOM_ARROW
-[assembly: MelonInfo(typeof(TurkishForces.Mod), "Turkish Forces for Freedom Arrow", "0.5.0", "TurkishForcesMod")]
+[assembly: MelonInfo(typeof(TurkishForces.Mod), "Turkish Forces for Freedom Arrow", "0.6.0", "TurkishForcesMod")]
 [assembly: MelonAdditionalDependencies("FreedomArrow.Runtime")]   // load after Freedom Arrow; without it MelonLoader reports the missing mod
 [assembly: MelonPriority(100)]
 #else

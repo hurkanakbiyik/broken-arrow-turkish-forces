@@ -28,7 +28,10 @@ This is a fan project. It has no connection to Steel Balalaika Studio, Slitherin
 | <img src="docs/img/SPEC_TR_MAR.png" width="56"> | Amphibious Marine Brigade | Heavy infantry in ZAHA vehicles, Altay tanks, wheeled PARS vehicles, no aircraft |
 | <img src="docs/img/SPEC_TR_THU.png" width="56"> | Thunder Corps | Mine-resistant vehicles, police special operations, drones, airlift, F-16s |
 
-- Own models for Bayraktar TB2 and AKINCI, AKSUNGUR, ANKA, ANKA-3, KAAN, Hürjet, T129 ATAK, PARS 6x6 and 8x8, Kirpi, Vuran, Cobra II, Ejder Yalçın, KAPLAN STA, ZAHA, KORKUT, HİSAR-A, HİSAR-O, SİPER, BORA, TRG-300 Kasırga and Roketsan Pusu.
+- Own models for Bayraktar TB2 and AKINCI, AKSUNGUR, ANKA, ANKA-3, KAAN, Hürjet, T129 ATAK, PARS 6x6 and 8x8, Kirpi, Vuran, Cobra II, Ejder Yalçın, KAPLAN STA, ZAHA, KORKUT, HİSAR-A, HİSAR-O, SİPER, BORA, TRG-300 Kasırga and Roketsan Pusu. Bolts, hinges, weld seams, running gear, panel lines and wear are modelled, with 4096 textures and four detail levels each.
+
+![Close-ups of the game models](docs/img/close_ups.jpg)
+
 - The other units borrow a similar model from the game or from Freedom Arrow. The full list is in [data/unit_list_freedom_arrow.csv](data/unit_list_freedom_arrow.csv).
 - A label in decks and lists for every unit, a card picture and an emblem for every own model.
 - Three computer opponents that play Turkish decks: Demir (armour), Yıldırım (motorized) and Anadolu (marines).
@@ -38,7 +41,7 @@ This is a fan project. It has no connection to Steel Balalaika Studio, Slitherin
 You need Broken Arrow on Steam and Freedom Arrow 1.0.0c or newer (about 21 GB).
 
 1. Install Freedom Arrow with its launcher and start it once with **PLAY** to see that it works. Close the game.
-2. Download `TurkishForces-FreedomArrow-0.5.0.bamod` from [Releases](https://github.com/hurkanakbiyik/broken-arrow-turkish-forces/releases/latest).
+2. Download `TurkishForces-FreedomArrow-0.6.0.bamod` from [Releases](https://github.com/hurkanakbiyik/broken-arrow-turkish-forces/releases/latest) (about 480 MB, because of the detailed models).
 3. Open Broken Arrow Mod Manager (from freedomarrow.app, "Manual install"), choose the game folder and add the file.
 4. Start the game from **Steam** with **Play Anti-Cheat Disabled**. Do not use PLAY in the Freedom Arrow launcher for this: it moves every mod that is not its own to the `FA-parked-mods` folder, to keep online matches fair.
 5. Check: `MelonLoader/Latest.log` in the game folder contains `Turkey added to database`.
@@ -60,7 +63,7 @@ The log is `MelonLoader/Latest.log` in the game folder. Look for lines of "Turki
 - After an update of the game or of Freedom Arrow the add-on may refuse to load. It then changes nothing and writes the reason to the log.
 - A log can contain your player name. Read it before you post it.
 
-**State of 0.5.0:** the offline checks pass. Version 0.4.0 has been played. The gun fix and the badges of 0.5.0 still need a test in the game, so reports are welcome.
+**State of 0.6.0:** the offline checks pass. Version 0.4.0 has been played. The gun fix and badges from 0.5.0 and the rebuilt models of 0.6.0 still need a test in the game, so reports are welcome.
 
 There is also an [edition without Freedom Arrow](docs/vanilla-edition.md), with borrowed models only. It is older and less tested.
 

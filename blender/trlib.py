@@ -120,7 +120,7 @@ class B:
             me = bpy.data.meshes.new(bone); bm.to_mesh(me); bm.free(); o = bpy.data.objects.new(bone, me); o["bone"] = bone; bpy.context.scene.collection.objects.link(o); out.append(o)
         for i, (bone, c, u, v, img) in enumerate(s.decals):
             P = [(-1, -1), (1, -1), (1, 1), (-1, 1)] if not img.startswith("round") else [(math.cos(t * math.pi / 14) * .97, math.sin(t * math.pi / 14) * .97) for t in range(28)]
-            me = bpy.data.meshes.new(f"decal{i}"); me.from_pydata([c + u * x + v * y for x, y in P], [], [tuple(range(len(P)))]); l = me.uv_layers.new(name="src"); me.uv_layers.new(name="bake")
+            me = bpy.data.meshes.new(f"decal{i}"); me.from_pydata([c + u * x + v * y for x, y in P], [], [tuple(range(len(P)))]); l = me.uv_layers.new(name="src"); me.uv_layers.new(name="bake"); q = me.uv_layers.new(name="par"); [setattr(e, "uv", (-99, -99)) for e in q.data]
             for k, (x, y) in enumerate(P): l.data[k].uv = (x / 2 + .5, y / 2 + .5)
             o = bpy.data.objects.new(me.name, me); o["bone"] = bone; o["img"] = img; bpy.context.scene.collection.objects.link(o); out.append(o)
         return out

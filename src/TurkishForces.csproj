@@ -16,7 +16,7 @@
   </ItemGroup>
   <!-- -p:Edition=FreedomArrow builds the add-on for the Freedom Arrow mod -->
   <PropertyGroup><PackDir>..\data\pack</PackDir></PropertyGroup>
-  <PropertyGroup Condition="'$(Edition)'=='FreedomArrow'"><AssemblyName>TurkishForcesFA</AssemblyName><Version>0.5.0</Version><DefineConstants>$(DefineConstants);FREEDOM_ARROW</DefineConstants><PackDir>..\data\pack_fa</PackDir></PropertyGroup>
+  <PropertyGroup Condition="'$(Edition)'=='FreedomArrow'"><AssemblyName>TurkishForcesFA</AssemblyName><Version>0.6.0</Version><DefineConstants>$(DefineConstants);FREEDOM_ARROW</DefineConstants><PackDir>..\data\pack_fa</PackDir></PropertyGroup>
   <ItemGroup>
     <EmbeddedResource Include="$(PackDir)\*.json" LogicalName="pack/%(Filename)%(Extension)" />
     <EmbeddedResource Include="..\data\icons\*.png" LogicalName="icons/%(Filename)%(Extension)" />
