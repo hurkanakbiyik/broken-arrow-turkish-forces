@@ -35,6 +35,7 @@ Labels, badges, texts and models can be changed with Python and Blender alone:
 
 ## Rules
 
+- Your contribution is published under the licences of this project: Apache 2.0 for code, CC BY 4.0 for models and images. See [NOTICE](NOTICE).
 - No files from the game, from Freedom Arrow or from other mods. Own work or work with a licence that allows it.
 - No online or rated use, and nothing that hides the mod from the game's checks.
 - For models and labels, add a picture to the pull request.

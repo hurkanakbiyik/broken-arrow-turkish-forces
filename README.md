@@ -68,6 +68,16 @@ There is also an [edition without Freedom Arrow](docs/vanilla-edition.md), with 
 
 Pull requests are welcome: balance, missing units, better models, translations, fixes. See [CONTRIBUTING.md](CONTRIBUTING.md) for the layout and the checks.
 
+## Licence and credit
+
+You may use, change and share this work, also in other mods, if you give credit where users can see it:
+
+> Based on "Turkish Forces for Broken Arrow" by [hurkanakbiyik](https://github.com/hurkanakbiyik/broken-arrow-turkish-forces) and the Broken Arrow Türkiye community
+
+- Code: [Apache License 2.0](LICENSE). Keep the [NOTICE](NOTICE) file with it.
+- 3D models, card pictures, emblems, labels and badges: [CC BY 4.0](LICENSE-ART.txt).
+- Data that comes from Broken Arrow or Freedom Arrow is not covered. It belongs to its owners.
+
 ## Sources
 
 The unit list follows the concept document "BrokenArrow_TurkishArmedForces_Concept_r2_072025". Values it does not give are estimates.

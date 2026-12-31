@@ -1,0 +1,21 @@
+Turkish Forces for Broken Arrow
+Copyright 2026 hurkanakbiyik and the Broken Arrow Türkiye community
+https://github.com/hurkanakbiyik/broken-arrow-turkish-forces
+
+If you share this work, or something made from it, keep this credit where
+users can see it (mod page, README or credits screen):
+
+    Based on "Turkish Forces for Broken Arrow" by hurkanakbiyik
+    and the Broken Arrow Türkiye community
+    https://github.com/hurkanakbiyik/broken-arrow-turkish-forces
+
+Code (src, tools, tests, and the scripts in blender and labels):
+    Apache License 2.0, see LICENSE
+3D models, card pictures, emblems, labels, badges and preview images:
+    Creative Commons Attribution 4.0 International, see LICENSE-ART.txt
+
+Not covered, because it belongs to others:
+    - values in data/pack and data/pack_fa that come from Broken Arrow or
+      Freedom Arrow
+    - names and trademarks of the game, of Freedom Arrow and of manufacturers
+    - the font in docs/fonts (SIL Open Font License, see docs/fonts/OFL.txt)
